@@ -57,7 +57,6 @@ My phone is a Pixel 10 with [[Android]].
 
 ## Other
 
-- [[Obsidian]] keeps notes.
 - [[Google Maps]], [[Google Translate]], and [[Wolfram Alpha]]
 - [[Duolingo]] and the [[Bible App]]
 - [[Wallpaper Moe]] shows my wallpapers. I made it.

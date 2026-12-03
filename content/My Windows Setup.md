@@ -7,6 +7,9 @@ My [[Windows]] PC runs Windows 11 Pro. I do most work on [[My NixOS Setup|NixOS]
 - [[winget]] installs the apps that are not in Scoop.
 - [[7-Zip]] opens archives.
 - [[Ventoy]] makes bootable USB drives.
+- [[WizTree]] shows what uses disk space.
+- [[CrystalDiskInfo]] monitors disk health.
+- [[FurMark]] stress-tests the GPU.
 
 ## Terminal
 
