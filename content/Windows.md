@@ -3,3 +3,5 @@
 An OS by [[Microsoft]].
 
 I [[Use|use]] it.
+
+See [[My Windows Setup]].
