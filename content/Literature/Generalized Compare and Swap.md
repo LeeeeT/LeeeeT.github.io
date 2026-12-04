@@ -2,6 +2,8 @@
 title: "Generalized Compare and Swap"
 ---
 
+Tags: [[Literature]]
+
 [arXiv](https://arxiv.org/abs/2410.19102)
 
 Vassos Hadzilacos, Myles Thiessen, Sam Toueg, 2024. Preprint.

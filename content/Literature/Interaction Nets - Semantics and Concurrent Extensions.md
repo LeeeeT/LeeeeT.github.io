@@ -2,6 +2,8 @@
 title: "Interaction Nets: Semantics and Concurrent Extensions"
 ---
 
+Tags: [[Literature]]
+
 [Homepage](https://lipn.univ-paris13.fr/~mazza/papers/Thesis.pdf)
 
 Damiano Mazza, 2006. Thesis.

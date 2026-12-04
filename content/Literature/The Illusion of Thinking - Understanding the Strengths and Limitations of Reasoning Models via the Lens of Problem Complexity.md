@@ -2,6 +2,8 @@
 title: "The Illusion of Thinking: Understanding the Strengths and Limitations of Reasoning Models via the Lens of Problem Complexity"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.52202/085713-3603)
 
 Parshin Shojaee, Iman Mirzadeh, Keivan Alizadeh, Maxwell Horton, Samy Bengio, Mehrdad Farajtabar, 2025.

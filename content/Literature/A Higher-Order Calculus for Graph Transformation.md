@@ -2,6 +2,8 @@
 title: "A Higher-Order Calculus for Graph Transformation"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.1016/j.entcs.2002.09.005)
 
 Maribel Fernández, Ian Mackie, Jorge Sousa Pinto, 2007.

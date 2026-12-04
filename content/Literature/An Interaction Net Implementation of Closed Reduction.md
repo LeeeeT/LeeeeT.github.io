@@ -2,6 +2,8 @@
 title: "An Interaction Net Implementation of Closed Reduction"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.1007/978-3-642-24452-0_3)
 
 Ian Mackie, 2011.

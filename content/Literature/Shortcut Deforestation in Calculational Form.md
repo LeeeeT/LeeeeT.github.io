@@ -2,6 +2,8 @@
 title: "Shortcut Deforestation in Calculational Form"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.1145/224164.224221)
 
 Akihiko Takano, Erik Meijer, 1995.

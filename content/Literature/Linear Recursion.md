@@ -2,6 +2,8 @@
 title: "Linear Recursion"
 ---
 
+Tags: [[Literature]]
+
 [arXiv](https://arxiv.org/abs/1001.3368)
 
 Sandra Alves, Maribel Fernández, Mário Florido, Ian Mackie, 2016. Preprint.

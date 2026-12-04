@@ -2,6 +2,8 @@
 title: "A Syntax for Linear Logic"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.1007/3-540-58027-1_24)
 
 Philip Wadler, 1994.

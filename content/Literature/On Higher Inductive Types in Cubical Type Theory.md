@@ -2,6 +2,8 @@
 title: "On Higher Inductive Types in Cubical Type Theory"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.1145/3209108.3209197)
 
 Thierry Coquand, Simon Huber, Anders Mörtberg, 2018.

@@ -2,6 +2,8 @@
 title: "Linear Logic"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.1016/0304-3975(87)90045-4)
 
 Jean-Yves Girard, 1987.

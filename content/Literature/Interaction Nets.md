@@ -2,6 +2,8 @@
 title: "Interaction Nets"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.1145/96709.96718)
 
 Yves Lafont, 1990.

@@ -2,6 +2,8 @@
 title: "Operational Equivalence for Interaction Nets"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.1016/S0304-3975(02)00637-0)
 
 Maribel Fernández, Ian Mackie, 2003.

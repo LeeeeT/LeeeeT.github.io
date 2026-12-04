@@ -2,6 +2,8 @@
 title: "Cubical Type Theory: A Constructive Interpretation of the Univalence Axiom"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.4230/LIPIcs.TYPES.2015.5)
 
 Cyril Cohen, Thierry Coquand, Simon Huber, Anders Mörtberg, 2018.

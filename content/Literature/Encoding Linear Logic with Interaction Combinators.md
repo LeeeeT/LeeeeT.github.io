@@ -2,6 +2,8 @@
 title: "Encoding Linear Logic with Interaction Combinators"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.1006/inco.2002.3163)
 
 Ian Mackie, Jorge Sousa Pinto, 2002.

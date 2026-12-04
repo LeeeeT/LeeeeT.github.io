@@ -2,6 +2,8 @@
 title: "Implementing Lazy Functional Languages on Stock Hardware: The Spineless Tagless G-machine"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.1017/S0956796800000319)
 
 Simon L. Peyton Jones, 1992.

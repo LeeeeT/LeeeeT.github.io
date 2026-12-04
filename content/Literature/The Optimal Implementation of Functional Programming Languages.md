@@ -2,6 +2,8 @@
 title: "The Optimal Implementation of Functional Programming Languages"
 ---
 
+Tags: [[Literature]]
+
 [Homepage](https://www.cambridge.org/9780521621120)
 
 Andrea Asperti, Stefano Guerrini, 1998. Book.

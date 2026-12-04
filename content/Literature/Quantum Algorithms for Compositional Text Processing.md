@@ -2,6 +2,8 @@
 title: "Quantum Algorithms for Compositional Text Processing"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.4204/EPTCS.406.8)
 
 Tuomas Laakkonen, Konstantinos Meichanetzidis, Bob Coecke, 2024.

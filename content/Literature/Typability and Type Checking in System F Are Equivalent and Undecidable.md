@@ -2,6 +2,8 @@
 title: "Typability and Type Checking in System F Are Equivalent and Undecidable"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.1016/S0168-0072(98)00047-5)
 
 J. B. Wells, 1999.

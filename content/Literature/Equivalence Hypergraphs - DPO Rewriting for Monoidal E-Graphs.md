@@ -2,6 +2,8 @@
 title: "Equivalence Hypergraphs: DPO Rewriting for Monoidal E-Graphs"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.1109/LICS65433.2025.00023)
 
 Aleksei Tiurin, Chris Barrett, Dan R. Ghica, Nick Hu, 2025.

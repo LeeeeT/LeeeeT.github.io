@@ -2,6 +2,8 @@
 title: "An Encoding of Interaction Nets in OCaml"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.4204/EPTCS.417.1)
 
 Nikolaus Huber, Wang Yi, 2025.

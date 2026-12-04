@@ -2,6 +2,8 @@
 title: "Call-by-Need in Token-Passing Nets"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.1017/S0960129506005408)
 
 François-Régis Sinot, 2006.

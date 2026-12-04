@@ -2,6 +2,8 @@
 title: "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.1038/s41586-025-09422-z)
 
 DeepSeek-AI, 2025.

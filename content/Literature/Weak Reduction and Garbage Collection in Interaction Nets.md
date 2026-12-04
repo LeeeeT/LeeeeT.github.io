@@ -2,6 +2,8 @@
 title: "Weak Reduction and Garbage Collection in Interaction Nets"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.1016/S1571-0661(05)82614-3)
 
 Jorge Sousa Pinto, 2003.

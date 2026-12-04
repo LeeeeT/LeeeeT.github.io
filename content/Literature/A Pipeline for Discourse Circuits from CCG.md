@@ -2,6 +2,8 @@
 title: "A Pipeline for Discourse Circuits from CCG"
 ---
 
+Tags: [[Literature]]
+
 [arXiv](https://arxiv.org/abs/2311.17892)
 
 Jonathon Liu, Razin A. Shaikh, Benjamin Rodatz, Richie Yeung, Bob Coecke, 2023. Preprint.

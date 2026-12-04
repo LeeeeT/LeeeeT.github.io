@@ -2,6 +2,8 @@
 title: "Elaborating Dependent (Co)pattern Matching"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.1145/3236770)
 
 Jesper Cockx, Andreas Abel, 2018.

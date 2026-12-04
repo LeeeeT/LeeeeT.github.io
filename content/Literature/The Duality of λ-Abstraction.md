@@ -2,6 +2,8 @@
 title: "The Duality of λ-Abstraction"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.1145/3704848)
 
 Vikraman Choudhury, Simon J. Gay, 2025.

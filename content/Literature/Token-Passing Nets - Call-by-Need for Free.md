@@ -2,6 +2,8 @@
 title: "Token-Passing Nets: Call-by-Need for Free"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.1016/j.entcs.2005.09.027)
 
 François-Régis Sinot, 2006.

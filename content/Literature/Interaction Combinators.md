@@ -2,6 +2,8 @@
 title: "Interaction Combinators"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.1006/inco.1997.2643)
 
 Yves Lafont, 1997.

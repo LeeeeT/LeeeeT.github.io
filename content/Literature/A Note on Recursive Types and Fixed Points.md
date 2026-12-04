@@ -2,6 +2,8 @@
 title: "A Note on Recursive Types and Fixed Points"
 ---
 
+Tags: [[Literature]]
+
 [Homepage](https://cs.bc.edu/~stumpaa/notes/recursive-types-and-fixed-points.pdf)
 
 Aaron Stump, 2017. Lecture notes.

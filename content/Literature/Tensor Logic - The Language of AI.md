@@ -2,6 +2,8 @@
 title: "Tensor Logic: The Language of AI"
 ---
 
+Tags: [[Literature]]
+
 [arXiv](https://arxiv.org/abs/2510.12269)
 
 Pedro Domingos, 2025. Preprint.

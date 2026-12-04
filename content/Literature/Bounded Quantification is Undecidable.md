@@ -2,6 +2,8 @@
 title: "Bounded Quantification is Undecidable"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.1145/143165.143228)
 
 Benjamin C. Pierce, 1992.

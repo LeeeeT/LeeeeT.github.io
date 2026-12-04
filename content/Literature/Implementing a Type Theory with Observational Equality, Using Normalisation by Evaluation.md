@@ -2,6 +2,8 @@
 title: "Implementing a Type Theory with Observational Equality, Using Normalisation by Evaluation"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.4230/LIPIcs.TYPES.2024.5)
 
 Matthew Sirman, Meven Lennon-Bertrand, Neel Krishnaswami, 2025.

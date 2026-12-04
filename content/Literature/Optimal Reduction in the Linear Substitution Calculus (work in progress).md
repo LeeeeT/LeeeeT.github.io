@@ -2,6 +2,8 @@
 title: "Optimal Reduction in the Linear Substitution Calculus (work in progress)"
 ---
 
+Tags: [[Literature]]
+
 [Homepage](https://foones.github.io/files/talks/2014-05-Optimal_Reduction_in_the_Linear_Substitution_Calculus.pdf)
 
 Pablo Barenbaum, Eduardo Bonelli, 2014. Slides.

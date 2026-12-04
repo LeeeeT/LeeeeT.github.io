@@ -2,6 +2,8 @@
 title: "The Geometric Computer: Turing Completeness, Free Energy, and Learning in a Digital Brain on S³"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.5281/zenodo.19578024)
 
 Walter Henrique Alves da Silva, 2026. Preprint.

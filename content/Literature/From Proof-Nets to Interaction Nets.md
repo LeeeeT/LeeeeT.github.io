@@ -2,6 +2,8 @@
 title: "From Proof-Nets to Interaction Nets"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.1017/CBO9780511629150.012)
 
 Yves Lafont, 1995.

@@ -2,6 +2,8 @@
 title: "Why Language Models Hallucinate"
 ---
 
+Tags: [[Literature]]
+
 [arXiv](https://arxiv.org/abs/2509.04664)
 
 Adam Tauman Kalai, Ofir Nachum, Santosh S. Vempala, Edwin Zhang, 2025. Preprint.

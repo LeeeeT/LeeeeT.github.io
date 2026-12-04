@@ -2,6 +2,8 @@
 title: "A Denotational Semantics for the Symmetric Interaction Combinators"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.1017/S0960129507006135)
 
 Damiano Mazza, 2007.

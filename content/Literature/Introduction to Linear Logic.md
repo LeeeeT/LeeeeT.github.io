@@ -2,6 +2,8 @@
 title: "Introduction to Linear Logic"
 ---
 
+Tags: [[Literature]]
+
 [Homepage](https://www.brics.dk/LS/96/6/)
 
 Torben Braüner, 1996. Lecture notes.

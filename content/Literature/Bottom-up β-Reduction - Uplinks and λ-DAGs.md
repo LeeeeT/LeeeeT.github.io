@@ -2,6 +2,8 @@
 title: "Bottom-up β-Reduction: Uplinks and λ-DAGs"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.1007/978-3-540-31987-0_16)
 
 Olin Shivers, Mitchell Wand, 2005.

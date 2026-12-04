@@ -2,6 +2,8 @@
 title: "Client-Server Sessions in Linear Logic"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.1145/3473567)
 
 Zesen Qian, G. A. Kavvos, Lars Birkedal, 2021.

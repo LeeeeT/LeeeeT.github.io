@@ -2,6 +2,8 @@
 title: "Codes for Quotient Inductive Inductive Types"
 ---
 
+Tags: [[Literature]]
+
 [Homepage](https://akaposi.github.io/qiit.pdf)
 
 Ambrus Kaposi, András Kovács, 2017. Preprint.

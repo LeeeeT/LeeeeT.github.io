@@ -2,6 +2,8 @@
 title: "Proof Equivalence in MLL Is PSPACE-Complete"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.2168/LMCS-12(1:2)2016)
 
 Willem Heijltjes, Robin Houston, 2016.

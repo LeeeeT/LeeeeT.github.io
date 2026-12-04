@@ -2,6 +2,8 @@
 title: "Optimizing Optimal Reduction: A Type Inference Algorithm for Elementary Affine Logic"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.1145/1131313.1131315)
 
 Paolo Coppola, Simone Martini, 2006.

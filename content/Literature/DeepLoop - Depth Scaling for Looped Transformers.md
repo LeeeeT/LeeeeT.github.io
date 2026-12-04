@@ -2,6 +2,8 @@
 title: "DeepLoop: Depth Scaling for Looped Transformers"
 ---
 
+Tags: [[Literature]]
+
 [arXiv](https://arxiv.org/abs/2607.13491)
 
 Shuzhen Li, Yifan Zhang, Jiacheng Guo, Quanquan Gu, Mengdi Wang, 2026. Preprint.

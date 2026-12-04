@@ -2,6 +2,8 @@
 title: "Solving the Relevance Problem with Predictive Processing"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.1080/09515089.2025.2460502)
 
 Tom Darling, Andrew W. Corcoran, Jakob Hohwy, 2026.

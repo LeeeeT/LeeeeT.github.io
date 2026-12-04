@@ -2,6 +2,8 @@
 title: "Language Modeling Is Compression"
 ---
 
+Tags: [[Literature]]
+
 [arXiv](https://arxiv.org/abs/2309.10668)
 
 Grégoire Delétang, Anian Ruoss, Paul-Ambroise Duquenne, Elliot Catt, Tim Genewein, Christopher Mattern, Jordi Grau-Moya, Li Kevin Wenliang, Matthew Aitchison, Laurent Orseau, Marcus Hutter, Joel Veness, 2024.

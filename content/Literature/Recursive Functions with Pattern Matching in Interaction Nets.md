@@ -2,6 +2,8 @@
 title: "Recursive Functions with Pattern Matching in Interaction Nets"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.1016/j.entcs.2009.10.017)
 
 Maribel Fernández, Ian Mackie, Shinya Sato, Matthew Walker, 2009.

@@ -2,6 +2,8 @@
 title: "Proof Nets through the Lens of Graph Theory"
 ---
 
+Tags: [[Literature]]
+
 [Homepage](https://www.nguyentito.eu/2019-05-rome.pdf)
 
 Lê Thành Dũng (Tito) Nguyễn, 2019. Slides.

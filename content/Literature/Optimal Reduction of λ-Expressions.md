@@ -2,6 +2,8 @@
 title: "Optimal Reduction of λ-Expressions"
 ---
 
+Tags: [[Literature]]
+
 [Homepage](https://www.cs.unibo.it/~asperti/SLIDES/optimal.pdf)
 
 Andrea Asperti, 2009. Slides.

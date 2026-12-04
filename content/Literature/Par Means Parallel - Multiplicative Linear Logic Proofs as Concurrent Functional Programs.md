@@ -2,6 +2,8 @@
 title: "Par Means Parallel: Multiplicative Linear Logic Proofs as Concurrent Functional Programs"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.1145/3371086)
 
 Federico Aschieri, Francesco A. Genco, 2020.

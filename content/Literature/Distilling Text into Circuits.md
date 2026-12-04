@@ -2,6 +2,8 @@
 title: "Distilling Text into Circuits"
 ---
 
+Tags: [[Literature]]
+
 [arXiv](https://arxiv.org/abs/2301.10595)
 
 Vincent Wang-Maścianica, Jonathon Liu, Bob Coecke, 2023. Preprint.

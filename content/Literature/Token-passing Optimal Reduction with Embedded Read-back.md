@@ -2,6 +2,8 @@
 title: "Token-passing Optimal Reduction with Embedded Read-back"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.4204/EPTCS.225.7)
 
 Anton Salikhmetov, 2016.

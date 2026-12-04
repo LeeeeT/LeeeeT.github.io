@@ -2,6 +2,8 @@
 title: "Higher Observational Type Theory"
 ---
 
+Tags: [[Literature]]
+
 [Homepage](https://home.sandiego.edu/~shulman/papers/txst-seminar.pdf)
 
 Michael Shulman, 2025. Slides.

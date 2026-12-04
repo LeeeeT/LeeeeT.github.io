@@ -2,6 +2,8 @@
 title: "HOL in HOL: Mechanized Soundness, Completeness and Consistency, with and without Infinity"
 ---
 
+Tags: [[Literature]]
+
 [arXiv](https://arxiv.org/abs/2611.17884)
 
 Christoph Benzmüller, Daniel Kirchner, 2026. Preprint.

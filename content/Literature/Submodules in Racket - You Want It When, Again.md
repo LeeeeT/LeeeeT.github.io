@@ -2,6 +2,8 @@
 title: "Submodules in Racket: You Want It When, Again?"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.1145/2517208.2517211)
 
 Matthew Flatt, 2013.

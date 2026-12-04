@@ -2,6 +2,8 @@
 title: "Nominal Rewriting"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.1016/j.ic.2006.12.002)
 
 Maribel Fernández, Murdoch J. Gabbay, 2007.

@@ -2,6 +2,8 @@
 title: "Towards Observational Type Theory"
 ---
 
+Tags: [[Literature]]
+
 [Homepage](http://www.strictlypositive.org/ott.pdf)
 
 Thorsten Altenkirch, Conor McBride, 2006. Preprint.

@@ -2,6 +2,8 @@
 title: "A Simple Proof of a Theorem of Statman"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.1016/0304-3975(92)90020-G)
 
 Harry G. Mairson, 1992.

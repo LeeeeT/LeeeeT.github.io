@@ -2,6 +2,8 @@
 title: "Optimality and Inefficiency: What Isn't a Cost Model of the Lambda Calculus?"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.1145/232627.232639)
 
 Julia L. Lawall, Harry G. Mairson, 1996.

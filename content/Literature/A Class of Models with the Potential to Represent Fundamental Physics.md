@@ -2,6 +2,8 @@
 title: "A Class of Models with the Potential to Represent Fundamental Physics"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.25088/ComplexSystems.29.2.107)
 
 Stephen Wolfram, 2020.

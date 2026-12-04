@@ -2,6 +2,8 @@
 title: "Lazy Functions as Processes"
 ---
 
+Tags: [[Literature]]
+
 [Homepage](https://www.cs.uoregon.edu/Reports/DRP-201403-Maurer.pdf)
 
 Luke Maurer, 2014. Thesis.

@@ -2,6 +2,8 @@
 title: "(Optimal) Duplication Is Not Elementary Recursive"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.1145/325694.325707)
 
 Andrea Asperti, Paolo Coppola, Simone Martini, 2000.

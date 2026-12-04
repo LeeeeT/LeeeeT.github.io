@@ -2,6 +2,8 @@
 title: "Quotients by Idempotent Functions in Cedille"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.1007/978-3-030-47147-7_1)
 
 Andrew Marmaduke, Christopher Jenkins, Aaron Stump, 2020.

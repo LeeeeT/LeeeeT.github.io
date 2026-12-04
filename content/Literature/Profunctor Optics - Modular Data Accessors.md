@@ -2,6 +2,8 @@
 title: "Profunctor Optics: Modular Data Accessors"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.22152/programming-journal.org/2017/1/7)
 
 Matthew Pickering, Jeremy Gibbons, Nicolas Wu, 2017.

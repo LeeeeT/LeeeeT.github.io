@@ -2,6 +2,8 @@
 title: "LLMs Can Get “Brain Rot”!"
 ---
 
+Tags: [[Literature]]
+
 [arXiv](https://arxiv.org/abs/2510.13928)
 
 Shuo Xing, Junyuan Hong, Yifan Wang, Runjin Chen, Zhenyu Zhang, Ananth Grama, Zhengzhong Tu, Zhangyang Wang, 2025. Preprint.

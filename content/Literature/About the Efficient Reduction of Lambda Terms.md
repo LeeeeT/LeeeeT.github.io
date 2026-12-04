@@ -2,6 +2,8 @@
 title: "About the Efficient Reduction of Lambda Terms"
 ---
 
+Tags: [[Literature]]
+
 [arXiv](https://arxiv.org/abs/1701.04240)
 
 Andrea Asperti, 2017. Preprint.

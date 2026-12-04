@@ -2,6 +2,8 @@
 title: "Dependent Optics"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.4204/EPTCS.380.8)
 
 Pietro Vertechi, 2023.

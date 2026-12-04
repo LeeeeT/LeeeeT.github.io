@@ -2,6 +2,8 @@
 title: "Extending Interaction Nets towards the Real World"
 ---
 
+Tags: [[Literature]]
+
 [Homepage](https://web.archive.org/web/20150506152706/http://logic.at/staff/jiresch/thesis/thesis.pdf)
 
 Eugen Jiresch, 2012. Thesis.

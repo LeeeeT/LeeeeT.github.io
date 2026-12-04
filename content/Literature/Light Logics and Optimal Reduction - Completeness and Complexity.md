@@ -2,6 +2,8 @@
 title: "Light Logics and Optimal Reduction: Completeness and Complexity"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.1016/j.ic.2010.10.002)
 
 Patrick Baillot, Paolo Coppola, Ugo Dal Lago, 2011.

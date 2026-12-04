@@ -2,6 +2,8 @@
 title: "An Algorithm for Optimal Lambda Calculus Reduction"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.1145/96709.96711)
 
 John Lamping, 1990.

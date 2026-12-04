@@ -2,6 +2,8 @@
 title: "Observational Equality: Now for Good"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.1145/3498693)
 
 Loïc Pujet, Nicolas Tabareau, 2022.

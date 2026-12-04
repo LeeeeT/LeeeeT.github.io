@@ -2,6 +2,8 @@
 title: "Understanding is Compression, Problem-Solving is Search, Intuition is Pattern-Matching"
 ---
 
+Tags: [[Literature]]
+
 [Homepage](https://ncase.me/alexnot-paper)
 
 Nicky Case, Nora Danger, 2026. Preprint.

@@ -2,6 +2,8 @@
 title: "Models of β-Reduction for Implementations"
 ---
 
+Tags: [[Literature]]
+
 [Homepage](https://convecs.inria.fr/people/Frederic.Lang/phd.html)
 
 Frédéric Lang, 1998. Thesis.

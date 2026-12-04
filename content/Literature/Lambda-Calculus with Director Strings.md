@@ -2,6 +2,8 @@
 title: "Lambda-Calculus with Director Strings"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.1007/s00200-005-0169-9)
 
 Maribel Fernández, Ian Mackie, François-Régis Sinot, 2005.

@@ -2,6 +2,8 @@
 title: "A Feasible Algorithm for Typing in Elementary Affine Logic"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.1007/11417170_6)
 
 Patrick Baillot, Kazushige Terui, 2005.

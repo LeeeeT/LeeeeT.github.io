@@ -2,6 +2,8 @@
 title: "The ℵ-Calculus: A Declarative Model of Reversible Programming"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.1007/978-3-031-09005-9_11)
 
 Hannah Earley, 2022.

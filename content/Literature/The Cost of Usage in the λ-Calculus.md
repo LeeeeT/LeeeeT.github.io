@@ -2,6 +2,8 @@
 title: "The Cost of Usage in the λ-Calculus"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.1109/LICS.2013.35)
 
 Andrea Asperti, Jean-Jacques Lévy, 2013. Slides.

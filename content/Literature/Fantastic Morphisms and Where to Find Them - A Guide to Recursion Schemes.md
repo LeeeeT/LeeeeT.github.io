@@ -2,6 +2,8 @@
 title: "Fantastic Morphisms and Where to Find Them: A Guide to Recursion Schemes"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.1007/978-3-031-16912-0_9)
 
 Zhixuan Yang, Nicolas Wu, 2022.

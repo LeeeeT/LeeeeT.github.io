@@ -2,6 +2,8 @@
 title: "Δ-Nets: Interaction-Based System for Optimal Parallel λ-Reduction"
 ---
 
+Tags: [[Literature]]
+
 [arXiv](https://arxiv.org/abs/2505.20314)
 
 Daniel Augusto Rizzi Salvadori, 2025. Preprint.

@@ -2,6 +2,8 @@
 title: "Pure Subtype Systems Are Type-Safe"
 ---
 
+Tags: [[Literature]]
+
 [arXiv](https://arxiv.org/abs/2407.13882v1)
 
 Valentin Pasquale, Álvaro García-Pérez, 2024. Preprint.

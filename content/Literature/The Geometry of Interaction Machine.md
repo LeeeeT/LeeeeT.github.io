@@ -2,6 +2,8 @@
 title: "The Geometry of Interaction Machine"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.1145/199448.199483)
 
 Ian Mackie, 1995.

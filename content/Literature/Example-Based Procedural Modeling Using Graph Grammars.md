@@ -2,6 +2,8 @@
 title: "Example-Based Procedural Modeling Using Graph Grammars"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.1145/3592119)
 
 Paul Merrell, 2023.

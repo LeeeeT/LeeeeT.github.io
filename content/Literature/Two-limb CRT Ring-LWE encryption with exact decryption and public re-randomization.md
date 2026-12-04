@@ -2,6 +2,8 @@
 title: "Two-limb CRT Ring-LWE encryption with exact decryption and public re-randomization"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.1007/s13389-026-00401-2)
 
 Damir Vodenicarevic, Andrei Fleiser, Pierre Seznec, Karen Mayen Naranjo, Lucas Foucher, Léo Besançon, Thybault Alabarbe, Jean-François Morcillo, Benjamin Reynes, Lilian Urvoy, 2026.

@@ -2,6 +2,8 @@
 title: "Pure Subtype Systems: A Type Theory for Extensible Software"
 ---
 
+Tags: [[Literature]]
+
 [Homepage](http://hdl.handle.net/1842/3937)
 
 DeLesley Hutchins, 2009. Thesis.

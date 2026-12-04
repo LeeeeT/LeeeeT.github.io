@@ -2,6 +2,8 @@
 title: "Proof-Oriented Programming in F*"
 ---
 
+Tags: [[Literature]]
+
 [Homepage](https://fstar-lang.org/tutorial/)
 
 Nikhil Swamy, Guido Martínez, Aseem Rastogi, 2025. Book.

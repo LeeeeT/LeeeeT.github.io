@@ -2,6 +2,8 @@
 title: "Encoding Left Reduction in the λ-Calculus with Interaction Nets"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.1017/S0960129502003754)
 
 Sylvain Lippi, 2002.

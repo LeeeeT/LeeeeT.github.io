@@ -2,6 +2,8 @@
 title: "Interaction Nets with McCarthy's amb"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.1016/S1571-0661(05)80363-9)
 
 Maribel Fernández, Lionel Khalil, 2002.

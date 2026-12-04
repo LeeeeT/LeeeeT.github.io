@@ -2,6 +2,8 @@
 title: "The Little Typer"
 ---
 
+Tags: [[Literature]]
+
 [Homepage](https://thelittletyper.com/)
 
 Daniel P. Friedman, David Thrane Christiansen, 2018. Book.

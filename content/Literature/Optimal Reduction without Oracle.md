@@ -2,6 +2,8 @@
 title: "Optimal Reduction without Oracle?"
 ---
 
+Tags: [[Literature]]
+
 [arXiv](https://arxiv.org/abs/1701.04691)
 
 Anton Salikhmetov, 2017. Preprint.

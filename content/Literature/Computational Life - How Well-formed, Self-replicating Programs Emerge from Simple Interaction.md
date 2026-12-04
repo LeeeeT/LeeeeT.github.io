@@ -2,6 +2,8 @@
 title: "Computational Life: How Well-formed, Self-replicating Programs Emerge from Simple Interaction"
 ---
 
+Tags: [[Literature]]
+
 [arXiv](https://arxiv.org/abs/2406.19108)
 
 Blaise Agüera y Arcas, Jyrki Alakuijala, James Evans, Ben Laurie, Alexander Mordvintsev, Eyvind Niklasson, Ettore Randazzo, Luca Versari, 2024. Preprint.

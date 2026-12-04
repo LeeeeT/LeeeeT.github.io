@@ -2,6 +2,8 @@
 title: "Subtyping Recursive Types"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.1145/155183.155231)
 
 Roberto M. Amadio, Luca Cardelli, 1993.

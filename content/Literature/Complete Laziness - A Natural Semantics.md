@@ -2,6 +2,8 @@
 title: "Complete Laziness: A Natural Semantics"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.1016/j.entcs.2008.03.058)
 
 François-Régis Sinot, 2008.

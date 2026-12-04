@@ -2,6 +2,8 @@
 title: "On the Complexity of Normalization for the Planar λ-Calculus"
 ---
 
+Tags: [[Literature]]
+
 [arXiv](https://arxiv.org/abs/2404.05276)
 
 Anupam Das, Damiano Mazza, Lê Thành Dũng (Tito) Nguyễn, Noam Zeilberger, 2024. Preprint.

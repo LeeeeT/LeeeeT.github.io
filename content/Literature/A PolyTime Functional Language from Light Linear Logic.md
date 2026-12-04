@@ -2,6 +2,8 @@
 title: "A PolyTime Functional Language from Light Linear Logic"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.1007/978-3-642-11957-6_7)
 
 Patrick Baillot, Marco Gaboardi, Virgile Mogbil, 2010.

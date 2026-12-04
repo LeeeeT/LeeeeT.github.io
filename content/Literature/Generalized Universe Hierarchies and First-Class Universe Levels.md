@@ -2,6 +2,8 @@
 title: "Generalized Universe Hierarchies and First-Class Universe Levels"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.4230/LIPIcs.CSL.2022.28)
 
 András Kovács, 2022.

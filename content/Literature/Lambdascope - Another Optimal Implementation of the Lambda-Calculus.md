@@ -2,6 +2,8 @@
 title: "Lambdascope: Another Optimal Implementation of the Lambda-Calculus"
 ---
 
+Tags: [[Literature]]
+
 [Homepage](https://web.archive.org/web/20040720022254/http://www.phil.uu.nl/~oostrom/publication/pdf/lambdascope.pdf)
 
 Vincent van Oostrom, Kees-Jan van de Looij, Marijn Zwitserlood, 2004.

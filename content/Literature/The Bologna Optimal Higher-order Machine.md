@@ -2,6 +2,8 @@
 title: "The Bologna Optimal Higher-order Machine"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.1017/S0956796800001994)
 
 Andrea Asperti, Cecilia Giovannetti, Andrea Naletto, 1996.

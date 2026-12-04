@@ -2,6 +2,8 @@
 title: "Stream Fusion: From Lists to Streams to Nothing at All"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.1145/1291151.1291199)
 
 Duncan Coutts, Roman Leshchinskiy, Don Stewart, 2007.

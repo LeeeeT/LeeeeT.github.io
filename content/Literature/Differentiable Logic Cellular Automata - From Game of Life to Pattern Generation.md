@@ -2,6 +2,8 @@
 title: "Differentiable Logic Cellular Automata: From Game of Life to Pattern Generation"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.1162/isal.a.882)
 
 Pietro Miotti, Eyvind Niklasson, Ettore Randazzo, Alexander Mordvintsev, 2025.

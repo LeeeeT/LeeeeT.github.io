@@ -2,6 +2,8 @@
 title: "Programming in Martin-Löf's Type Theory: An Introduction"
 ---
 
+Tags: [[Literature]]
+
 [Homepage](https://www.cse.chalmers.se/research/group/logic/book/)
 
 Bengt Nordström, Kent Petersson, Jan M. Smith, 1990. Book.

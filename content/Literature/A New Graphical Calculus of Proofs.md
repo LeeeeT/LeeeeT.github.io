@@ -2,6 +2,8 @@
 title: "A New Graphical Calculus of Proofs"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.4204/EPTCS.48.8)
 
 Sandra Alves, Maribel Fernández, Ian Mackie, 2011.

@@ -2,6 +2,8 @@
 title: "Beta Reduction is Invariant, Indeed"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.1145/2603088.2603105)
 
 Beniamino Accattoli, Ugo Dal Lago, 2014.

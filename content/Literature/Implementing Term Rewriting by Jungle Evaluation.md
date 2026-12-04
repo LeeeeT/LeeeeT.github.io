@@ -2,6 +2,8 @@
 title: "Implementing Term Rewriting by Jungle Evaluation"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.1051/ita/1991250504451)
 
 Berthold Hoffmann, Detlef Plump, 1991.

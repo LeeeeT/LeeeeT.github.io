@@ -2,6 +2,8 @@
 title: "Bitcoin: A Peer-to-Peer Electronic Cash System"
 ---
 
+Tags: [[Literature]]
+
 [Homepage](https://bitcoin.org/bitcoin.pdf)
 
 Satoshi Nakamoto, 2008.

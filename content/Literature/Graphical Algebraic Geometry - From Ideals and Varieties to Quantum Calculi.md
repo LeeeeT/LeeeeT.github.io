@@ -2,6 +2,8 @@
 title: "Graphical Algebraic Geometry: From Ideals and Varieties to Quantum Calculi"
 ---
 
+Tags: [[Literature]]
+
 [arXiv](https://arxiv.org/abs/2605.13993)
 
 Dichuan Gao, Razin A. Shaikh, Aleks Kissinger, 2026. Preprint.

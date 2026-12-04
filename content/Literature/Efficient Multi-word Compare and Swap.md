@@ -2,6 +2,8 @@
 title: "Efficient Multi-word Compare and Swap"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.4230/LIPIcs.DISC.2020.4)
 
 Rachid Guerraoui, Alex Kogan, Virendra J. Marathe, Igor Zablotchi, 2020.

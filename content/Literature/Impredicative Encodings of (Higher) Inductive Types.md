@@ -2,6 +2,8 @@
 title: "Impredicative Encodings of (Higher) Inductive Types"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.1145/3209108.3209130)
 
 Steve Awodey, Jonas Frey, Sam Speight, 2018.

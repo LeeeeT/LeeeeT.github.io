@@ -2,6 +2,8 @@
 title: "Optimality and the Linear Substitution Calculus"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.4230/LIPIcs.FSCD.2017.9)
 
 Pablo Barenbaum, Eduardo Bonelli, 2017.

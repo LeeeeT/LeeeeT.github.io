@@ -2,6 +2,8 @@
 title: "Semantic Foundations of Equality Saturation"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.4230/LIPIcs.ICDT.2025.11)
 
 Dan Suciu, Yisu Remy Wang, Yihong Zhang, 2025.

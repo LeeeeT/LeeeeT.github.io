@@ -2,6 +2,8 @@
 title: "Hypernet Semantics of Programming Languages"
 ---
 
+Tags: [[Literature]]
+
 [Homepage](https://etheses.bham.ac.uk/id/eprint/10433/)
 
 Koko Muroya, 2019. Thesis.

@@ -2,6 +2,8 @@
 title: "Sequential and Concurrent Abstract Machines for Interaction Nets"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.1007/3-540-46432-8_18)
 
 Jorge Sousa Pinto, 2000.

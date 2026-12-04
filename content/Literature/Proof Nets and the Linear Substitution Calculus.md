@@ -2,6 +2,8 @@
 title: "Proof Nets and the Linear Substitution Calculus"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.1007/978-3-030-02508-3_3)
 
 Beniamino Accattoli, 2018.

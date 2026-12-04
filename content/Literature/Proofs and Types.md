@@ -2,6 +2,8 @@
 title: "Proofs and Types"
 ---
 
+Tags: [[Literature]]
+
 [Homepage](https://www.paultaylor.eu/stable/Proofs+Types.html)
 
 Jean-Yves Girard, Paul Taylor, Yves Lafont, 1989. Book.

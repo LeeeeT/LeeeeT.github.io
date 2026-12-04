@@ -2,6 +2,8 @@
 title: "Call-by-Name and Call-by-Value as Token-Passing Interaction Nets"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.1007/11417170_28)
 
 François-Régis Sinot, 2005.

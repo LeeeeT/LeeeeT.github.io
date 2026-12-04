@@ -2,6 +2,8 @@
 title: "Symmetry–Simplicity, Broken Symmetry–Complexity"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.1098/rsfs.2022.0075)
 
 David C. Krakauer, 2023. Article.

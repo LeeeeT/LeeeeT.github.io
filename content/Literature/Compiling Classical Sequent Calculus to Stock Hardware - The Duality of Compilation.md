@@ -2,6 +2,8 @@
 title: "Compiling Classical Sequent Calculus to Stock Hardware: The Duality of Compilation"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.1145/3720507)
 
 Philipp Schuster, Marius Müller, Klaus Ostermann, Jonathan Immanuel Brachthäuser, 2025.

@@ -2,6 +2,8 @@
 title: "Solving a PSPACE-Complete Problem by Recognizing P Systems with Restricted Active Membranes"
 ---
 
+Tags: [[Literature]]
+
 [Homepage](https://www.researchgate.net/publication/220444503)
 
 Artiom Alhazov, Carlos Martín-Vide, Linqiang Pan, 2003.

@@ -2,6 +2,8 @@
 title: "The Crisis in the Foundations of Mathematics"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.1515/9781400830398.142)
 
 José Ferreirós, 2008. Article.

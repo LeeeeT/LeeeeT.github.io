@@ -2,6 +2,8 @@
 title: "Functional Programming with Bananas, Lenses, Envelopes and Barbed Wire"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.1007/3540543961_7)
 
 Erik Meijer, Maarten Fokkinga, Ross Paterson, 1991.

@@ -2,6 +2,8 @@
 title: "Bidirectional Typing"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.1145/3450952)
 
 Jana Dunfield, Neel Krishnaswami, 2021.

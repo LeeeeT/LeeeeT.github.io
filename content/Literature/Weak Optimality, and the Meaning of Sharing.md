@@ -2,6 +2,8 @@
 title: "Weak Optimality, and the Meaning of Sharing"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.1145/2500365.2500606)
 
 Thibaut Balabonski, 2013.

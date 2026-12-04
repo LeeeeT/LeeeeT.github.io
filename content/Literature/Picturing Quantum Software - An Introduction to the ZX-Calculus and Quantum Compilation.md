@@ -2,6 +2,8 @@
 title: "Picturing Quantum Software: An Introduction to the ZX-Calculus and Quantum Compilation"
 ---
 
+Tags: [[Literature]]
+
 [Homepage](https://zxcalc.github.io/book/)
 
 Aleks Kissinger, John van de Wetering, 2024. Book.

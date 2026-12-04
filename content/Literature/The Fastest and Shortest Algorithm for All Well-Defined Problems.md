@@ -2,6 +2,8 @@
 title: "The Fastest and Shortest Algorithm for All Well-Defined Problems"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.1142/S0129054102001199)
 
 Marcus Hutter, 2002.

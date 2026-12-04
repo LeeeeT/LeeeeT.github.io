@@ -2,6 +2,8 @@
 title: "The True Concurrency of Differential Interaction Nets"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.1017/S0960129516000402)
 
 Damiano Mazza, 2018.

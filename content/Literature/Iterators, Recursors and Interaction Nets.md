@@ -2,6 +2,8 @@
 title: "Iterators, Recursors and Interaction Nets"
 ---
 
+Tags: [[Literature]]
+
 [arXiv](https://arxiv.org/abs/0910.3321)
 
 Ian Mackie, Jorge Sousa Pinto, Miguel Vilaça, 2009. Preprint.

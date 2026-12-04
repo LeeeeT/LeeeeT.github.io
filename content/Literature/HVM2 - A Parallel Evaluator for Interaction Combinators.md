@@ -2,6 +2,8 @@
 title: "HVM2: A Parallel Evaluator for Interaction Combinators"
 ---
 
+Tags: [[Literature]]
+
 [Homepage](https://github.com/HigherOrderCO/HVM/blob/main/paper/HVM2.pdf)
 
 Victor Taelin, 2024. Preprint.

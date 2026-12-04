@@ -2,6 +2,8 @@
 title: "E-Graphs With Bindings"
 ---
 
+Tags: [[Literature]]
+
 [arXiv](https://arxiv.org/abs/2505.00807)
 
 Aleksei Tiurin, Dan R. Ghica, Nick Hu, 2025. Preprint.

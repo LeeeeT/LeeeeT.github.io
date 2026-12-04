@@ -2,6 +2,8 @@
 title: "Optics By Example: Functional Lenses in Haskell"
 ---
 
+Tags: [[Literature]]
+
 [Homepage](https://leanpub.com/optics-by-example)
 
 Chris Penner, 2020. Book.

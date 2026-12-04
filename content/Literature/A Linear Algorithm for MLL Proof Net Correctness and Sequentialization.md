@@ -2,6 +2,8 @@
 title: "A Linear Algorithm for MLL Proof Net Correctness and Sequentialization"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.1016/j.tcs.2010.12.021)
 
 Stefano Guerrini, 2011.

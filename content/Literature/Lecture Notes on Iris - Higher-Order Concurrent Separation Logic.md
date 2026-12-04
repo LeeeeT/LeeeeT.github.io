@@ -2,6 +2,8 @@
 title: "Lecture Notes on Iris: Higher-Order Concurrent Separation Logic"
 ---
 
+Tags: [[Literature]]
+
 [Homepage](https://iris-project.org/tutorial-pdfs/iris-lecture-notes.pdf)
 
 Lars Birkedal, Aleš Bizjak, 2023. Lecture notes.

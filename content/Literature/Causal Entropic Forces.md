@@ -2,6 +2,8 @@
 title: "Causal Entropic Forces"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.1103/PhysRevLett.110.168702)
 
 Alexander D. Wissner-Gross, Cameron E. Freer, 2013.

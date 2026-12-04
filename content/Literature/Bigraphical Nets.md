@@ -2,6 +2,8 @@
 title: "Bigraphical Nets"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.4204/EPTCS.110.8)
 
 Maribel Fernández, Ian Mackie, Matthew Walker, 2013.

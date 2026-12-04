@@ -2,6 +2,8 @@
 title: "Foundations of Strong Call by Need"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.1145/3110264)
 
 Thibaut Balabonski, Pablo Barenbaum, Eduardo Bonelli, Delia Kesner, 2017.

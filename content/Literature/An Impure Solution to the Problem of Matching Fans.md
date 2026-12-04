@@ -2,6 +2,8 @@
 title: "An Impure Solution to the Problem of Matching Fans"
 ---
 
+Tags: [[Literature]]
+
 [arXiv](https://arxiv.org/abs/1710.07516)
 
 Anton Salikhmetov, 2017. Preprint.

@@ -2,6 +2,8 @@
 title: "The Parametric Continuation Monad"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.1017/S0960129515000328)
 
 Paul-André Melliès, 2017.

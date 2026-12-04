@@ -2,6 +2,8 @@
 title: "Nockchain: A Distributed Market for Verifiable Computation"
 ---
 
+Tags: [[Literature]]
+
 [Homepage](https://nockchain.org/nockchain.pdf)
 
 Logan Allen, Justin Murphy, 2026. Article.

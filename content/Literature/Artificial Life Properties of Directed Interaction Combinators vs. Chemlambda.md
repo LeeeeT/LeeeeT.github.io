@@ -2,6 +2,8 @@
 title: "Artificial Life Properties of Directed Interaction Combinators vs. Chemlambda"
 ---
 
+Tags: [[Literature]]
+
 [arXiv](https://arxiv.org/abs/2005.06060)
 
 Marius Buliga, 2020. Preprint.

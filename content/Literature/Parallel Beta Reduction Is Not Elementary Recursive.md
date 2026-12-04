@@ -2,6 +2,8 @@
 title: "Parallel Beta Reduction Is Not Elementary Recursive"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.1006/inco.2001.2869)
 
 Andrea Asperti, Harry G. Mairson, 2001.

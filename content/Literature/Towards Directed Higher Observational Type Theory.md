@@ -2,6 +2,8 @@
 title: "Towards Directed Higher Observational Type Theory"
 ---
 
+Tags: [[Literature]]
+
 [Homepage](http://jacobneu.com/research/abstracts/HoTT-UF-2022.pdf)
 
 Jacob Neumann, 2022. Article.

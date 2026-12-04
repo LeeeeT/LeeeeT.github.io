@@ -2,6 +2,8 @@
 title: "On the Expressivity of Elementary Linear Logic: Characterizing Ptime and an Exponential Time Hierarchy"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.1016/j.ic.2014.10.005)
 
 Patrick Baillot, 2015.

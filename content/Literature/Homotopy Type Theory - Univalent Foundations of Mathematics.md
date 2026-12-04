@@ -2,6 +2,8 @@
 title: "Homotopy Type Theory: Univalent Foundations of Mathematics"
 ---
 
+Tags: [[Literature]]
+
 [Homepage](https://homotopytypetheory.org/book/)
 
 The Univalent Foundations Program, 2013. Book.

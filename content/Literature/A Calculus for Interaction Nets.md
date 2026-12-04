@@ -2,6 +2,8 @@
 title: "A Calculus for Interaction Nets"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.1007/10704567_10)
 
 Maribel Fernández, Ian Mackie, 1999.

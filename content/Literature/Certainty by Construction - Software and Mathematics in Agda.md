@@ -2,6 +2,8 @@
 title: "Certainty by Construction: Software and Mathematics in Agda"
 ---
 
+Tags: [[Literature]]
+
 [Homepage](https://leanpub.com/certainty-by-construction)
 
 Sandy Maguire, 2023. Book.

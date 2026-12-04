@@ -2,6 +2,8 @@
 title: "Safe Operators: Brackets Closed Forever — Optimizing Optimal λ-Calculus Implementations"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.1007/s002000050083)
 
 Andrea Asperti, Juliusz Chroboczek, 1997.

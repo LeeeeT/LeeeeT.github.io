@@ -2,6 +2,8 @@
 title: "Parallel Needed Reduction for Pure Interaction Nets"
 ---
 
+Tags: [[Literature]]
+
 [arXiv](https://arxiv.org/abs/1702.06092)
 
 Anton Salikhmetov, 2017. Preprint.

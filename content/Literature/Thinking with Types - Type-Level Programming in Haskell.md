@@ -2,6 +2,8 @@
 title: "Thinking with Types: Type-Level Programming in Haskell"
 ---
 
+Tags: [[Literature]]
+
 [Homepage](https://leanpub.com/thinking-with-types)
 
 Sandy Maguire, 2018. Book.

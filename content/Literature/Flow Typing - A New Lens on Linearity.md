@@ -2,6 +2,8 @@
 title: "Flow Typing: A New Lens on Linearity"
 ---
 
+Tags: [[Literature]]
+
 [Homepage](https://people.cs.nott.ac.uk/pszgmh/flow-typing.pdf)
 
 Sky Wilshaw, Graham Hutton, 2027.

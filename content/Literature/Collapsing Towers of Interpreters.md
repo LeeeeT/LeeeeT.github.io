@@ -2,6 +2,8 @@
 title: "Collapsing Towers of Interpreters"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.1145/3158140)
 
 Nada Amin, Tiark Rompf, 2018.

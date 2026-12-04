@@ -2,6 +2,8 @@
 title: "The Dao of Functional Programming"
 ---
 
+Tags: [[Literature]]
+
 [Homepage](https://github.com/BartoszMilewski/DaoFP)
 
 Bartosz Milewski, 2025. Book.

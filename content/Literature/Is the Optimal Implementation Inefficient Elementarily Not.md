@@ -2,6 +2,8 @@
 title: "Is the Optimal Implementation Inefficient? Elementarily Not"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.4230/LIPIcs.FSCD.2017.17)
 
 Stefano Guerrini, Marco Solieri, 2017.

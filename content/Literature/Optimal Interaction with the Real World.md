@@ -2,6 +2,8 @@
 title: "Optimal Interaction with the Real World"
 ---
 
+Tags: [[Literature]]
+
 [Homepage](https://marvinborner.de/ba.pdf)
 
 Marvin Borner, 2025. Thesis.

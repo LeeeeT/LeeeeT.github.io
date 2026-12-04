@@ -2,6 +2,8 @@
 title: "Observational Equivalence and Full Abstraction in the Symmetric Interaction Combinators"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.2168/LMCS-5(4:6)2009)
 
 Damiano Mazza, 2009.

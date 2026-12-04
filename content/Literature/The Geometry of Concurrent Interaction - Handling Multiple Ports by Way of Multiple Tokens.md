@@ -2,6 +2,8 @@
 title: "The Geometry of Concurrent Interaction: Handling Multiple Ports by Way of Multiple Tokens"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.1109/LICS.2017.8005112)
 
 Ugo Dal Lago, Ryo Tanaka, Akira Yoshimizu, 2017.

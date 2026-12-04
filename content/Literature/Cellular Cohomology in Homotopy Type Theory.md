@@ -2,6 +2,8 @@
 title: "Cellular Cohomology in Homotopy Type Theory"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.23638/LMCS-16(2:7)2020)
 
 Ulrik Buchholtz, Kuen-Bang Hou (Favonia), 2020.

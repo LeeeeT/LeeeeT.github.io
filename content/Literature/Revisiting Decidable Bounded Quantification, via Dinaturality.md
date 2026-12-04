@@ -2,6 +2,8 @@
 title: "Revisiting Decidable Bounded Quantification, via Dinaturality"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.46298/entics.10474)
 
 James Laird, 2023.

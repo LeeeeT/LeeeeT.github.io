@@ -2,6 +2,8 @@
 title: "On Interaction, Continuations and Defunctionalization"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.1007/978-3-642-38946-7_16)
 
 Ulrich Schöpp, 2013.

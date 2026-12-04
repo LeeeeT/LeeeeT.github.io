@@ -2,6 +2,8 @@
 title: "The Church-Scott Representation of Inductive and Coinductive Data"
 ---
 
+Tags: [[Literature]]
+
 [Homepage](https://www.cs.ru.nl/~herman/PUBS/ChurchScottDataTypes.pdf)
 
 Herman Geuvers, 2015. Preprint.

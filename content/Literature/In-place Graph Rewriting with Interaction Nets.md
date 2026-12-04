@@ -2,6 +2,8 @@
 title: "In-place Graph Rewriting with Interaction Nets"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.4204/EPTCS.225.4)
 
 Ian Mackie, Shinya Sato, 2016.

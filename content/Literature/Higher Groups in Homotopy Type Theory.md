@@ -2,6 +2,8 @@
 title: "Higher Groups in Homotopy Type Theory"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.1145/3209108.3209150)
 
 Ulrik Buchholtz, Floris van Doorn, Egbert Rijke, 2018.

@@ -2,6 +2,8 @@
 title: "About the Chasm Separating the Goals of Hilbert's Consistency Program From the Second Incompleteness Theorem"
 ---
 
+Tags: [[Literature]]
+
 [arXiv](https://arxiv.org/abs/1807.04717)
 
 Dan E. Willard, 2018. Preprint.

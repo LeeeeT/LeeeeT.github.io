@@ -2,6 +2,8 @@
 title: "A Curry-Howard Correspondence for Linear, Reversible Computation"
 ---
 
+Tags: [[Literature]]
+
 [DOI](https://doi.org/10.46298/lmcs-21(3:4)2025)
 
 Kostia Chardonnet, Alexis Saurin, Benoît Valiron, 2025.
