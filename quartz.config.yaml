@@ -15,30 +15,37 @@ configuration:
     fontOrigin: googleFonts
     cdnCaching: true
     typography:
-      header: Schibsted Grotesk
-      body: Source Sans Pro
+      title:
+        name: Kosugi Maru
+        weights: [400]
+      header:
+        name: Varela Round
+        weights: [400]
+      body:
+        name: Nunito
+        weights: [400, 600, 700]
       code: IBM Plex Mono
     colors:
       lightMode:
-        light: "#faf8f8"
-        lightgray: "#e5e5e5"
-        gray: "#727272"
-        darkgray: "#4e4e4e"
-        dark: "#2b2b2b"
-        secondary: "#284b63"
-        tertiary: "#587971"
-        highlight: rgba(143, 159, 169, 0.15)
-        textHighlight: "#fff23688"
+        light: "#f8f7fc"
+        lightgray: "#e2dfef"
+        gray: "#9a96b2"
+        darkgray: "#45425a"
+        dark: "#2c2a3d"
+        secondary: "#8b83b5"
+        tertiary: "#c27ba0"
+        highlight: rgba(139, 131, 181, 0.16)
+        textHighlight: "#ffe9a388"
       darkMode:
-        light: "#161618"
-        lightgray: "#393639"
-        gray: "#7f7f7f"
-        darkgray: "#d4d4d4"
-        dark: "#ebebec"
-        secondary: "#7b97aa"
-        tertiary: "#84a59d"
-        highlight: rgba(143, 159, 169, 0.15)
-        textHighlight: "#b3aa0288"
+        light: "#17161e"
+        lightgray: "#2f2d3d"
+        gray: "#8f8aa8"
+        darkgray: "#e3e0f0"
+        dark: "#f5f4fb"
+        secondary: "#8b83b5"
+        tertiary: "#e3a6c6"
+        highlight: rgba(139, 131, 181, 0.18)
+        textHighlight: "#4a457088"
   links:
     markdownLinkResolution: shortest
   contentIndex:

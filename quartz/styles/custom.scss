@@ -1,3 +1,26 @@
 @use "./variables.scss" as *;
+@use "./moe-common.scss";
 
-// put your custom CSS here!
+// Soft Mint: calm and easy to read, with small touches.
+body {
+  background-image: radial-gradient(color-mix(in srgb, var(--secondary) 10%, transparent) 1.2px, transparent 1.4px);
+  background-size: 28px 28px;
+}
+.page-title a::after {
+  content: " ♡";
+  color: var(--secondary);
+}
+article h2::before { content: "✧ "; color: var(--secondary); font-size: 0.8em; }
+article h2 {
+  border-bottom: 2px dotted var(--lightgray);
+  padding-bottom: 0.2em;
+}
+hr {
+  border: none;
+  text-align: center;
+  overflow: visible;
+  &::after { content: "· ✧ ·"; color: var(--gray); letter-spacing: 0.6em; }
+}
+.graph > .graph-outer {
+  background: color-mix(in srgb, var(--light) 85%, transparent);
+}

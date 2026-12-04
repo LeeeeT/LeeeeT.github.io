@@ -1,0 +1,39 @@
+// Shared moe base: rounded, bubbly parts.
+a.internal {
+  border-radius: 999px;
+  padding: 0 0.45em;
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+  &:hover {
+    background-color: color-mix(in srgb, var(--secondary) 18%, transparent);
+    transform: translateY(-1px);
+  }
+}
+pre, code, blockquote, .callout, img, table {
+  border-radius: 14px !important;
+}
+.search > .search-button {
+  border-radius: 999px;
+  border: 2px solid var(--lightgray);
+  background: color-mix(in srgb, var(--light) 70%, transparent);
+}
+.search-container .search-space {
+  border-radius: 22px;
+}
+.graph > .graph-outer, .global-graph-container {
+  border-radius: 22px !important;
+  border: 2px solid var(--lightgray) !important;
+}
+.popover > .popover-inner {
+  border-radius: 20px;
+  border: 2px solid var(--lightgray);
+}
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-thumb {
+  background: color-mix(in srgb, var(--secondary) 45%, transparent);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-track { background: transparent; }
+* { scrollbar-color: color-mix(in srgb, var(--secondary) 45%, transparent) transparent; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
